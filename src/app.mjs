@@ -25,5 +25,5 @@ app.use((req, res)=>{
 });
 
 app.listen(PORT,()=>{
-    console.log(`Servidor escuchando en http://localhost:${PORT}`)
+    console.log(`Servidor levantado desde el puerto:${PORT}. En el servidor`)
 }) 
