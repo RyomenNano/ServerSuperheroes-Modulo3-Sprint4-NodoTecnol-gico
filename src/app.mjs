@@ -5,7 +5,7 @@ import methodOverride from 'method-override';
 import expressLayouts from 'express-ejs-layouts'
 
 const app=express();
-const PORT=3000;
+const PORT= process.env.PORT || 3000;
 
 connectDB();
 
