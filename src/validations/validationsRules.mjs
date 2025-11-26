@@ -51,6 +51,7 @@ export const ActualizarSuperheroesValidacion = ()=>[
     body('poderes')
     .exists().withMessage("Introduzca mínimo 1 poder")
     .notEmpty().withMessage("Introduzca mínimo 1 poder")
+    .isArray({ min: 1 }).withMessage("Debe ser un array"),
 ]
 
 export const ValidacionDeId = ()=>[
