@@ -15,6 +15,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(methodOverride('_method'));
 app.use(expressLayouts)
+app.use(express.static("zPublic"));
 
 app.set('layout', 'layout')
 
